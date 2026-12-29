@@ -51,7 +51,7 @@ const NewsSection = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-14 items-stretch" role="list">
               {newsArticles.map((item) => {
                 const hasGallery = (item.image_urls && item.image_urls.length > 0) || !!item.youtube_url;
-                const forceInternal = item.slug === "cghub-mononews-2019";
+                const forceInternal = ["cghub-mononews-2019", "professor-petros-selekos-mononews-law-20-2026"].includes(item.slug);
                 const isExternal = !!item.external_url && !hasGallery && !forceInternal;
                 const linkProps = isExternal
                   ? { href: item.external_url!, target: "_blank" as const, rel: "noopener noreferrer" }
