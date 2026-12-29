@@ -23,6 +23,7 @@ export type Database = {
           name: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -59,6 +60,7 @@ export type Database = {
           title: string
           youtube_url: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string
           content?: string[]
